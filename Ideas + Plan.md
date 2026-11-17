@@ -14,7 +14,7 @@ For eg- In the 3d printing community in the ender 3 era it was always a hassle t
 - Aim to completely make a new rebuild in less than an hour
 - The modules for eg: I use a esp32 in my mcu board wont be soldered into the pcb cause if I damage it that means a completely new pcb instead simply use a replacable plug in board using headers.
 
-### A list of things which I desire (probably never gonna happen but 🤞)
+### A list of things which I desire
 - Web telemetry like an esp32 module which can upload running data to a webserver like sensor readings etc. For eg- I use this platform to build a micromouse car (Maze solving on its own!) I would like to see live where the car thinks it is, live TOF sensor data, decision tree etc 
 - OTA updates - like I said probably never going to happen cause it isnt too hard to upload code via usb but a nice addition
 - BIST - Boot time self test -> rather than me pulling my hair to find out which module is faulty it has inbuilt tests which report back to me if any module is not responding etc.

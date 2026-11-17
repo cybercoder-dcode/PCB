@@ -1,0 +1,34 @@
+# Modules 
+
+> this doc is simply to record all ideas and enlist the various features I desire in each module, It will be timelogged so as to keep track of changes.
+
+## Motor Module
+> One of the easier modules to design cause it doesnt take that much time to develop a motor board and rest of boards can have pinouts designed to this one
+### Details:
+- Target Motors - N20 12v Motors with encoders (A bit overused but are cheap, good torque and most importantly have encoders which are essential in anything precision)          
+![image](https://cdn.hackclub.com/01a1e8b4-54a7-7bf2-b893-7d1ea1e3e444/paste-1794905492968.png)
+
+- Target Motor Driver - TB6612FNG, Easy to use, small form factor and again cheap. ![image](https://cdn.hackclub.com/01a1e8b6-84af-71d4-a111-eefd54b9e43d/paste-1794905635066.png)
+
+Now either I can Use this board as is or have the option to completely design my motor board whout a breakout board.
+A custom board although will be harder to design and iterate will be much smaller and more customizable. Like this generic HW -188 variant ig does not have all features I need. First of all the pins are way too small like it wont be able to handle much current as is. Like is just on the brink. Can draw 1.2 A continuous and 3.2A peak and motor stall current is 0.3 Amps actually who am I kidding this is well within the range. 
+Check different commonly used motors - Oh N20 motors on 6V have 1A stall current so this will also work !
+- Probably will design both board ideas and will test both out. 
+- ![](https://cdn.hackclub.com/01a1e8bf-89c9-7a2a-bc41-676c05c8a58b/paste-1794906224931.png)
+- Good inspiration board, contains a decoupling cap, P channel mofset and a zener diode for reverse current protection and VMOT goes via mofset and then through a set of caps to become usable directly via ic and motors
+![Hello??
+](https://cdn.hackclub.com/01a1e8c6-f1e8-706f-a114-da7e6f0b7c9b/paste-1794906713000.png)
+- Cant understand why the source and drain gates are opposite I think?? My bad I had switched the input side up 😭  
+
+- Directly connected wires for encoders routed internally through pcb. Each N20 Motor has 6 wires 2 for M+ M- and 4 for encoders 2 of which can be combined so effectively ve reduce wiring from 12 to 10 ! 😊
+- Probably XT 60 connectors for using lipo batteries which will also have have a chonky connector. Like not a simple screw terminal but one much bigger.
+- COnnecter for UBEC cause the wires never fit your normal terminal. UBEC -> MCU -> Motor board Voltage. 
+- Remove standby pin never have I ever needed to disable it.
+- Ok so 100% need debugging buttons and leds which manually run motors, Used this feature in this board and fell in love with it
+![](https://cdn.hackclub.com/01a1e8d3-3e97-7fd8-841c-3934867a96af/paste-1794907518836.png)
+![](https://cdn.hackclub.com/01a1e8d3-9352-731f-9830-b6d3ea9651e9/paste-1794907540817.png)
+- As you can see has 2 sets of buttons and leds which can help me to run and debug motors without ever needing to use a mcu!! ⭐ 
+- 1 more debug led to indicare reverse polarity actually wont be a big concern but still needed
+- Test probes, Power Led (Enough leds), 
+- Capacitors almost forgot these!!
+- Maybe a fuse which when getting hot like breaks the circuit saw a great scott video on these, Leaning towards using a cheap breakout board for reusability and my carrier pcb will have more complex things. Simply so that I can use it in other cases as well! 
