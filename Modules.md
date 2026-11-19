@@ -32,3 +32,29 @@ Check different commonly used motors - Oh N20 motors on 6V have 1A stall current
 - Test probes, Power Led (Enough leds), 
 - Capacitors almost forgot these!!
 - Maybe a fuse which when getting hot like breaks the circuit saw a great scott video on these, Leaning towards using a cheap breakout board for reusability and my carrier pcb will have more complex things. Simply so that I can use it in other cases as well! 
+- Add 5v to 3.3v on Pico Board Not on motor Board!
+
+Day 3:
+Designed 70-80 % of schematic, gonna recheck the tb6612fbg pinout
+and finish it today
+Fixed!
+![image](https://cdn.hackclub.com/01a1f27e-346b-7fc5-b18f-3e4efac255b2/paste-1795069719915.png)
+
+
+FOOTPRINTS:-
+- Solder pads tht for motors (can also then be replaced by those headers)
+- cant do tantalum capacitors
+- https://robu.in/product/47-uf-25v-surface-mount-electrolytic-capacitor-pack-of-20/
+- Trying to learn how to draw footprints and get the dimensions right
+- The board i will use is legit a square ! 810mils x 810mils
+- Centre to centre gap is 601.6mils
+- 100mils pin to pin so 2.54mm as expected
+- Board doesnt feel square actually
+- ![image](https://cdn.hackclub.com/01a1f2b8-7a25-7a41-ae89-c63c2755960a/paste-1795073539388.png)
+- ts aint a square
+- General consensus around 18mm
+- Bye for now
+
+![image](https://cdn.hackclub.com/01a1f2eb-eae3-74b4-a5ae-78fa804cedec/paste-1795076909680.png)
+
+![image](https://cdn.hackclub.com/01a1f2ee-9f21-7da9-af5b-41c7cf3c15eb/paste-1795077087830.png)
