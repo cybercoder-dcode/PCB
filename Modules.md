@@ -58,3 +58,17 @@ FOOTPRINTS:-
 ![image](https://cdn.hackclub.com/01a1f2eb-eae3-74b4-a5ae-78fa804cedec/paste-1795076909680.png)
 
 ![image](https://cdn.hackclub.com/01a1f2ee-9f21-7da9-af5b-41c7cf3c15eb/paste-1795077087830.png)
+
+
+#### DAY 3
+- https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/
+- https://robu.in/product/kf301-2-pin-5-08mm-pitch-plug-in-screw-terminal-block-connector-pack-of-5/
+- encoder output will be 3.3v so no need for logic level shifting
+- ![
+](https://cdn.hackclub.com/01a1f80c-a955-7c97-92ad-d0cc1d9cccce/paste-1795162943121.png)
+- https://robu.in/product-category/film-resistors/?filters=%7B%22case-package%22%3A%5B66341%5D%2C%22resistance-ohm%22%3A%5B127096%2C127097%2C127092%5D%7D&page=1
+- https://robu.in/product/5mm-red-surface-mount-led-pack-of-50/ RED LED POLARITY
+- https://robu.in/product/680-ohm-1-4w-1206-surface-mount-chip-resistor-pack-of-100/
+- https://robu.in/product/362-5mm-tactile-push-button-switch-20pcs/
+- https://robu.in/product/b3u-1000p-omron-2-5mm-1-6mm-round-button-50ma-vertical-welding-3mm-spst-1-53n-12v-smd2-5x3mm-tactile-switches-rohs/
+- ![image](https://cdn.hackclub.com/01a1f82a-5646-7af1-a6f7-07eef068b2c0/paste-1795164887928.png)
