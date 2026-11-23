@@ -72,3 +72,22 @@ FOOTPRINTS:-
 - https://robu.in/product/362-5mm-tactile-push-button-switch-20pcs/
 - https://robu.in/product/b3u-1000p-omron-2-5mm-1-6mm-round-button-50ma-vertical-welding-3mm-spst-1-53n-12v-smd2-5x3mm-tactile-switches-rohs/
 - ![image](https://cdn.hackclub.com/01a1f82a-5646-7af1-a6f7-07eef068b2c0/paste-1795164887928.png)
+
+
+#### Day 5
+> skipped Day 4
+- ![](https://cdn.hackclub.com/01a202dd-6a69-710f-af59-914478c0f3ff/paste-1795344393998.png)
+- https://robu.in/product/irf5305strlpbf-infineon-55v-31a-60m%cf%8910v16a-4v-1-p-channel-to-263-2-mosfets-rohs/
+- https://dfimg.dfrobot.com/wiki/17474/DRI0044_tb6612-dual-dc-motor-driver-module_schematics_v1.0.pdf
+
+#### Day 6
+- Gonna get into a flow today
+- changing to an IC system
+- https://robu.in/product/sn74lvc2g14dbvrg4-texas-instruments-logic-ic-inverter-dual-1-inputs-6-pins-sot-23/
+- [x] PWM check  
+- https://robu.in/product/0805-surface-mount-led-green-50-pcs/
+- https://robu.in/product/yageo-2-2k-ohm-1-4w-0805-surface-mount-resistor-pack-of-50/
+- https://www.lcsc.com/product-detail/C7500481.html?s_z=n_q_resettable%2520PTC%2520fuse%25201206%25203A%252024V
+
+- ![](https://cdn.hackclub.com/01a209ae-04e2-7e78-b0f9-4ba3521fdf0e/paste-1795458729469.png)
+- https://robu.in/product/1n4007-1w-diode-pack-of-30/
