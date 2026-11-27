@@ -91,3 +91,20 @@ FOOTPRINTS:-
 
 - ![](https://cdn.hackclub.com/01a209ae-04e2-7e78-b0f9-4ba3521fdf0e/paste-1795458729469.png)
 - https://robu.in/product/1n4007-1w-diode-pack-of-30/
+
+
+
+#### PCB MAKING FOR THIS
+- Discovered that the little U box marks the cathode (-ve) in Kicad !
+![image](https://cdn.hackclub.com/01a216fa-136c-7c0b-a700-64426b56413d/paste-1795681817883.png)
+- Really wanted to delay adding the buttons (ik i am legit too lazy but will start it 
+Actually was afraid cause this was a major appeal of this driver but no can do
+)
+- Added mounting holes!
+- Rounded the corners!
+- Its routing time
+- Quick status check
+- ![image](https://cdn.hackclub.com/01a21c68-0eca-7b1d-9ebe-374a466b5e0d/paste-1795772912515.png)
+- ![image](https://cdn.hackclub.com/01a21c68-795e-7485-adf5-2dcb43a1216e/paste-1795772939836.png)
+- On Google's advice starting with the important caps, is actually logical cause their paths need to be direct
+- ![image](https://cdn.hackclub.com/01a21e0e-713c-74e2-ad57-774289c39bdc/paste-1795800593442.png)
