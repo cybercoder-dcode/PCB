@@ -108,3 +108,14 @@ Actually was afraid cause this was a major appeal of this driver but no can do
 - ![image](https://cdn.hackclub.com/01a21c68-795e-7485-adf5-2dcb43a1216e/paste-1795772939836.png)
 - On Google's advice starting with the important caps, is actually logical cause their paths need to be direct
 - ![image](https://cdn.hackclub.com/01a21e0e-713c-74e2-ad57-774289c39bdc/paste-1795800593442.png)
+- https://onlyscrews.in/products/m2-5-x-20mm-phillips-pan-head-ss-304-screw-dia-2-5mm-length-16mm
+- May need spacers is actually a good solution
+- A copper pour may not actually work for VCC as will need vias so better to not use
+- Routed VCC with no errors!!
+- ROUTING DONE!!!
+- ![image](https://cdn.hackclub.com/01a23729-d3c7-717e-bff8-18fa603f3503/paste-1796221817893.png)
+- ![image](https://cdn.hackclub.com/01a2372a-8316-74b9-a959-72b141569d24/paste-1796221864392.png)
+- ![image](https://cdn.hackclub.com/01a2372c-0694-757e-95f3-7f60925e2d72/paste-1796221963677.png)
+- ![image](https://cdn.hackclub.com/01a2372d-6998-7b34-bd79-3313a960d2bb/paste-1796222054697.png)
+- Need to add test points + Artwork
+- getting pcb around 10-15 dollars
