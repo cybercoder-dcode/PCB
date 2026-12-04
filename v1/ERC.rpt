@@ -1,0 +1,23 @@
+ERC report (2026-11-23T23:11:25, Encoding UTF8)
+Report includes: Errors
+
+***** Sheet /
+[four_way_junction]: Four items connected at 863600, 889000
+    ; error
+    @(3400 mils, 3500 mils): Symbol SW2 Pin 2 [2, Passive, Line]
+    @(3400 mils, 3500 mils): Symbol SW5 Pin 2 [2, Passive, Line]
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(6600 mils, 750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+    @(5600 mils, 1050 mils): Symbol #FLG04 Pin 1 [Power output, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(6850 mils, 2650 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+
+ ** ERC messages: 3  Errors 3  Warnings 0
+
+ ** Ignored checks:
+    - More than one name given to this bus or net
+    - Symbol is not annotated
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

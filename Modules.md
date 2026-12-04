@@ -119,3 +119,16 @@ Actually was afraid cause this was a major appeal of this driver but no can do
 - ![image](https://cdn.hackclub.com/01a2372d-6998-7b34-bd79-3313a960d2bb/paste-1796222054697.png)
 - Need to add test points + Artwork
 - getting pcb around 10-15 dollars
+
+
+- ## Final day (I hope)
+- ![image](https://cdn.hackclub.com/01a2408f-9ec4-7333-bb4f-72e168c7d0df/paste-1796379486119.png)
+- Added Test Points!
+- Now Time for some B Silk and art!
+- Kicad is crashing a lot a lot
+- ![image](https://cdn.hackclub.com/01a2419d-5822-728b-afcc-85e00eee2dea/paste-1796397163223.png)
+- These random lines appearing out of nowhere
+- I'll try restoring backup
+- Worked !!
+- ![image](https://cdn.hackclub.com/01a241df-775c-795b-bd5e-5c2f1a90cb65/paste-1796401496170.png)
+- ![image](https://cdn.hackclub.com/01a241df-c1fd-7722-b97c-b2060fda5def/paste-1796401516251.png)
