@@ -94,7 +94,7 @@ FOOTPRINTS:-
 
 
 
-#### PCB MAKING FOR THIS
+### PCB MAKING FOR THIS
 - Discovered that the little U box marks the cathode (-ve) in Kicad !
 ![image](https://cdn.hackclub.com/01a216fa-136c-7c0b-a700-64426b56413d/paste-1795681817883.png)
 - Really wanted to delay adding the buttons (ik i am legit too lazy but will start it 
@@ -121,7 +121,7 @@ Actually was afraid cause this was a major appeal of this driver but no can do
 - getting pcb around 10-15 dollars
 
 
-- ## Final day (I hope)
+#### Final day (I hope)
 - ![image](https://cdn.hackclub.com/01a2408f-9ec4-7333-bb4f-72e168c7d0df/paste-1796379486119.png)
 - Added Test Points!
 - Now Time for some B Silk and art!
@@ -132,3 +132,96 @@ Actually was afraid cause this was a major appeal of this driver but no can do
 - Worked !!
 - ![image](https://cdn.hackclub.com/01a241df-775c-795b-bd5e-5c2f1a90cb65/paste-1796401496170.png)
 - ![image](https://cdn.hackclub.com/01a241df-c1fd-7722-b97c-b2060fda5def/paste-1796401516251.png)
+
+
+## MCU Module!! 
+> This is the most anticipated board!! I intend to add a lot of nifty features, QOL things and make it actually usable. Upon seeing this page/ file it looks a little scattered but works for me and I'll keep it as is moving ahead. (Maybe format a little Better)
+
+### Details / Planned Features:
+ - The Main Core will be the RP2040 which will handle the main logic including GPIO, motor movements encoders etc.
+ - Will either use a castellated esp32 xiao board or attach with headers, Its already very small and there's no need to reinvent the wheel over here 
+ 
+ ![image](https://cdn.hackclub.com/01a24c1d-a37c-7cf2-9d36-a5ca29eca673/paste-1796573338828.png)
+ - This board will allow for much needed wifi and bluetooth (BLE). Will use an esp32 C3 cause dont need much processing power
+ - The Pico board which I'll design probably wont make 2 board like a carrier board and a seperate castellated board cause that'll limit the design severely 
+ - Pico Board will have Usb C
+ - Will take heavy inspiration from https://github.com/hackclub/orpheus-pico (Orpheus Pico)
+ - Yeah A reset button, boot select as well
+ - PicoProbe?
+ - Some Leds (theres not much you can do with an already great board)
+ - More Flash Memory
+ - Dedicated extra headers pins for adding compatibility to more components + not yet thought of 
+ - Will add dedicated power lines
+ - Inbuilt I2C and voltage regulators (Some components work at 5v and the pico works at 3.3v so cross compatibilty)
+ - Gyroscope via headers
+ - I2C and SPI Connectors Extra!
+ - Ability to switch to battery to USB in an instant!
+ - Decoupling Caps Duh
+ - Compatibilty to Motor Board extremely easily
+ - Plan to make board quite small but packed!
+ - USB C Switch like instead of me fumbling with ultiple cables can switch between pico and xiao with a simple slide switch
+ - Maybe an Inbuilt OLED Screen (Tiny) Maybe with headers so as to reduce space needed
+ - Set of additional buttons easily available and usable if needed in future
+ - Future changes will be done once I have started the PCB design!
+
+
+#### BIG!!! Update
+- So I do robotics competitions as well (and this was why I had to take a break from pcb designing and it was why I even wanted to make a pcb)
+- So had a better result this time (came 3rd)
+- But the important thing is that 1st position holders had a really good car and had a custom pcb!! which they made on their own!
+- They ordered pcb from pcbpower
+- Used drop in tb6612fng 
+- did not use encoders to simplify complexity
+- directly used esp32 devboard with headers
+- Like is a good idea as it simplified wiring a lot
+- Is slightly basic cause no other features
+- But can take review help and inspo
+- Can also become a drop in micro module
+- Like my earlier module was slightly bigger, and had unnecessary features
+- This can be all in one pcb board with everything routed!
+- or a non encoder based n20 module for 4 motors
+- the current board design is only for 2 motors and designing for 4 motors will cause so many routing headaches
+- So the best plan is in such a module to directly make connect the ain, pwm etc wires togethor.
+- And the I2c Multiplexer doesnt work reliably like the ones on the market are very unreliable and was confirmed with other teams
+
+### Back on the PCB
+- will decide layer count and assembly later right now its pcb time! (starting with schem and a bit resource research)
+- Resources:
+  - https://github.com/KaiPereira/build-a-devboard
+  - https://github.com/hackclub/orpheus-pico
+  - https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008279-DS-2-hardware-design-with-rp2040.pdf
+- OKAY AN IDEA-> instead of a 2040 use a 2350 (I want more pain & and a 2040 is very common but 2350 is still unique)
+- Price is also very similar!
+- If I find resources I will jump?
+- Yes Most of them can be used as IS!!
+- **⭐https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008280-DS-2-hardware-design-with-rp2350.pdf**
+- Most Important RESOURCE!!!!
+- Getting started on schem and docs
+- VERY Less info on this board
+- Implementation guide is very vague 😭(maybe skill issue from my end??)
+- I will log all the pins and functions of each!!
+- Am I better off with 2040?
+- SO:
+  - Will use External Flash
+  - IOVDD is 3.3v
+  - DVDD is 1.1v
+  - ![image](https://cdn.hackclub.com/01a2705c-a99a-7f26-be08-5f8a25e6042f/paste-1797181451544.png)
+  - Structure for inductor based voltage step down
+  - Kicad has made many subcomponentes passive like hidden from main view
+  - For routing use Raspberry Pi's official design to save headache
+  - added decoupling caps
+  - only 7 caps needed not 8!
+  - Usb C as expected - Use 5.1k resistors on cc
+  - ![image](https://cdn.hackclub.com/01a278c2-a7cd-74d1-a387-83f0cde5478f/paste-1797322353190.png)
+  - This is a more efficient USB C circuit
+  - Directly taken from Pico 2 it uses a more efficient buck boost converter rather than an ldo
+  - we pull enable to high and ps (power saving mode to low)
+  - ![image](https://cdn.hackclub.com/01a278c3-db79-79f5-9c7b-b30eedc8ebc3/paste-1797322432595.png)
+  - From Pi foundation
+  - We can use more powerful caps if needed but right now using 10u
+  - So the crystall Oscillator need ~10pf to work as per datasheet, we use 2 15pf caps which add up to 7.5pf in series (for caps it works oppposite as that to resistors) and we take about 3 pf for parasitic capacitance
+  - Pull Up resistor as sometimes during boot it can unreliably not pull flash to high
+  - Am I dumb??? I asked ai for help in a schem and noticed later I just had to replicated the implementation guide 
+  - NOW ON NO AI!!
+  - ![image](https://cdn.hackclub.com/01a278fe-a9ed-7ce7-b60d-9133f92710e9/paste-1797326284917.png)
+  - added psram, Run Button and debug connector!
